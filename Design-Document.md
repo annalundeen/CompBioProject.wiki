@@ -22,7 +22,9 @@ Intrinsically Disordered Regions (IDRs) are regions of proteins that lack stable
 ## Retrieve Protein Sequences from UniProt
 The first step of this project is retrieving the protein sequences required for this analysis. Protein sequences will be downloaded from UniProt using Biopython. The script will take a list of UniProt accession IDs as input and retrieve the corresponding FASTA files for the protein sequences. Proteins used in this analysis include the scorpion toxin LqhIII, Nav1.5 cardiac sodium channel, and three muscle regulatory proteins of interest: ABLIM1, MYBPC, and MYL2. The UniProt accession IDS for sequence retrieval are listed below.
 
- The output of this step will be the FASTA files containing amino acid sequences for each protein. Then, these sequences will be used as inputs for downstream motif identification and scanning analyses.
+![Untitled](https://github.com/user-attachments/assets/de668a95-bfec-43ef-8951-6678d998c34d)
+
+The output of this step will be the FASTA files containing amino acid sequences for each protein. Then, these sequences will be used as inputs for downstream motif identification and scanning analyses.
 
 ## Identify Conserved Motifs in the Nav1.5 Loop
 The next step is identifying conserved sequence motifs within the region of the Nav1.5 sodium channel that interacts with the toxin LqhIII. Motif identification will be performed using the MEME Suite tool FIMO (Find Individual Motif Occurrences), which scans protein sequences for occurrences of known motifs.
